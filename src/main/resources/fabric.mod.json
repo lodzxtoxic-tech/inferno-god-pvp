@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "inferno_god_pvp",
+  "version": "0.2.1",
+  "name": "INFERNO GOD PvP",
+  "environment": "client",
+  "entrypoints": { "client": ["com.inferno.godpvp.InfernoGodPvP"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
